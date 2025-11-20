@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perpustakaan</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header Start -->
+    <header class="bg-transparent absolute top-0 left-0 w-full z-10">
+      <div class="mx-auto w-full max-w-7xl px-0 md:px-4 lg:px-20">
+        <div class="flex items-center justify-between h-16">
+          <!-- LOGO -->
+          <a href="#home" class="font-bold text-lg text-gray-900">Perpustakaan</a>
+
+          <!-- NAV WRAPPER -->
+          <div class="relative">
+            <!-- HAMBURGER -->
+            <button id="hamburger" type="button" class="md:hidden p-2 focus:outline-none">
+              <div class="hamburger-line"></div>
+              <div class="hamburger-line"></div>
+              <div class="hamburger-line"></div>
+            </button>
+
+            <!-- NAV MENU -->
+            <nav id="nav-menu" class="hidden absolute right-0 top-12 py-5 bg-white shadow-lg rounded-lg max-w-[250px] w-[200px]">
+              <ul class="block">
+                <li class="group">
+                  <a href="#home" class="block text-base text-gray-800 py-2 px-6 group-hover:text-blue-600">Beranda</a>
+                </li>
+                <li class="group">
+                  <a href="#about" class="block text-base text-gray-800 py-2 px-6 group-hover:text-blue-600">Tentang Kami</a>
+                </li>
+                <li class="group">
+                  <a href="#contact" class="block text-base text-gray-800 py-2 px-6 group-hover:text-blue-600">Kontak</a>
+                </li>
+                <li class="group">
+                  <a href="#login" class="block text-base text-gray-800 py-2 px-6 group-hover:text-blue-600">Login Admin</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Header End -->
+
+    <!-- Hero Section Start -->
+    <section id="Home" class="pt-36">
+      <div class="mx-auto w-full max-w-7xl px-0 md:px-4 lg:px-20">
+        <div class="flex flex-wrap">
+          <div class="w-full self-center px-4">
+            <div class="max-w-xl mx-auto mt-10 mb-10 md:px-4 lg:px-20">
+              <form class="flex items-center bg-white border border-gray-300 rounded-lg shadow-md overflow-hidden">
+                <input type="text" placeholder="judul buku, nama, NIM..." class="w-full py-3 px-4 text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500 grow" />
+
+                <button type="submit" class="bg-blue-600 text-white p-4 hover:bg-blue-700 transition duration-150 focus:outline-none shrink-0">
+                  <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="w-full self-start px-4 lg:w-1/2 lg:text-2xl">
+            <h1 class="text-4xl font-bold text-dark mt-1 mb-5 lg:text-5xl lg:pt-20">Selamat Datang di <span class="text-4xl font-bold text-primary">Perpustakaan</span></h1>
+            <p class="font-medium text-slate-400 mt-5 mb-10 leading-relaxed">Pusat informasi perpustakaan Sekolah</p>
+          </div>
+
+          <div class="w-full self-end px-4 lg:w-1/2">
+            <div class="relative mt-10 lg:mt-9 lg:right-0">
+              <img src="../img/hero.jpg" alt="Gambar Latar Perpustakaan" class="max-w-full mx-auto" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="pt-36 pb-32 lg:px-20">
+      <div class="container">
+        <div class="flex flex-wrap">
+          <div class="w-full px-4 mb-10">
+            <h2></h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
